@@ -151,8 +151,10 @@ activemq-data/
 
 # Environments
 .env
+.env.*
+!.env.example
 .envrc
-.venv
+.venv/
 env/
 venv/
 ENV/
@@ -221,3 +223,13 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Local evaluation artifacts and temporary files
+/.local/
+/docs/Evaluation-report.pdf
+/results/raw.jsonl
+/results/system_tests/targets.jsonl
+*.zip
+/tmp/
+*.tmp
+*.temp

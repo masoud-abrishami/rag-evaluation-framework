@@ -1,0 +1,520 @@
+[
+  {
+    "id": "F01",
+    "type": "direct_factual",
+    "question": "In the original Transformer, what quantity divides the query–key dot products before softmax?",
+    "reference_answer": "The square root of the key dimension, √dₖ.",
+    "source_documents": [
+      {
+        "title": "Attention Is All You Need",
+        "url": "https://proceedings.neurips.cc/paper_files/paper/2017/file/3f5ee243547dee91fbd053c1c4a845aa-Paper.pdf",
+        "course_entry": 1,
+        "evidence_location": "§3.2.1, equation 1"
+      }
+    ],
+    "expected_behavior": "Identify the divisor and where it is applied."
+  },
+  {
+    "id": "F02",
+    "type": "direct_factual",
+    "question": "In HyDE, what does the instruction-following model generate, and what is searched to return actual documents?",
+    "reference_answer": "It generates a hypothetical document from the query. A dense encoder maps the generated text to the corpus embedding space, and the system searches embeddings of real documents for neighbors.",
+    "source_documents": [
+      {
+        "title": "Precise Zero-Shot Dense Retrieval without Relevance Labels",
+        "url": "https://arxiv.org/pdf/2212.10496v1",
+        "course_entry": 28,
+        "evidence_location": "§3.2, equations 3–8 and the retrieval paragraph after equation 8"
+      }
+    ],
+    "expected_behavior": "Distinguish the generated search representation from the returned documents."
+  },
+  {
+    "id": "F03",
+    "type": "direct_factual",
+    "question": "What three scores determine which memories are retrieved in Generative Agents?",
+    "reference_answer": "Recency, importance, and relevance.",
+    "source_documents": [
+      {
+        "title": "Generative Agents: Interactive Simulacra of Human Behavior",
+        "url": "https://arxiv.org/html/2304.03442v2",
+        "course_entry": 68,
+        "evidence_location": "§4.1, final retrieval-score equation"
+      }
+    ],
+    "expected_behavior": "Name all three components."
+  },
+  {
+    "id": "F04",
+    "type": "direct_factual",
+    "question": "What are the three roles in Reflexion’s feedback loop?",
+    "reference_answer": "The Actor generates behavior, the Evaluator assesses it, and the Self-Reflection model turns feedback into written guidance for later attempts.",
+    "source_documents": [
+      {
+        "title": "Reflexion: Language Agents with Verbal Reinforcement Learning",
+        "url": "https://arxiv.org/pdf/2303.11366v4",
+        "course_entry": 38,
+        "evidence_location": "§3 and Algorithm 1"
+      }
+    ],
+    "expected_behavior": "Name each role and its responsibility."
+  },
+  {
+    "id": "F05",
+    "type": "direct_factual",
+    "question": "What baseline separates human–AI synergy from human augmentation in Vaccaro and colleagues’ meta-analysis?",
+    "reference_answer": "Synergy compares the combined system with the better of human-only and AI-only performance. Augmentation compares it with human-only performance.",
+    "source_documents": [
+      {
+        "title": "When combinations of humans and AI are useful: A systematic review and meta-analysis",
+        "url": "https://arxiv.org/html/2405.06087v2",
+        "course_entry": 20,
+        "doi": "10.1038/s41562-024-02024-1",
+        "evidence_location": "§4.2.1, Calculation of Effect Size (author preprint)"
+      }
+    ],
+    "expected_behavior": "State both baselines."
+  },
+  {
+    "id": "F06",
+    "type": "direct_factual",
+    "question": "What three inputs does a DSPy teleprompter generally need to compile a pipeline?",
+    "reference_answer": "A DSPy program, a training set, and an evaluation metric.",
+    "source_documents": [
+      {
+        "title": "DSPy: Compiling Declarative Language Model Calls into Self-Improving Pipelines",
+        "url": "https://arxiv.org/pdf/2310.03714v1",
+        "course_entry": 65,
+        "evidence_location": "§3.3, opening paragraph"
+      }
+    ],
+    "expected_behavior": "Identify all three inputs."
+  },
+  {
+    "id": "F07",
+    "type": "direct_factual",
+    "question": "When the self-preference study judged two answers, how did it reduce the effect of which answer appeared first?",
+    "reference_answer": "It evaluated both response orders and averaged the scores across the two runs.",
+    "source_documents": [
+      {
+        "title": "Self-Preference Bias in LLM-as-a-Judge",
+        "url": "https://arxiv.org/html/2410.21819v2",
+        "course_entry": 137,
+        "evidence_location": "§4.2, paragraph following equation 3"
+      }
+    ],
+    "expected_behavior": "Describe the swap and the averaging."
+  },
+  {
+    "id": "F08",
+    "type": "direct_factual",
+    "question": "In Plan-and-Act, when is the plan updated in the dynamic replanning variant?",
+    "reference_answer": "After each Executor step, the Planner uses the current state and earlier plans and actions to update the plan.",
+    "source_documents": [
+      {
+        "title": "Plan-and-Act: Improving Planning of Agents for Long-Horizon Tasks",
+        "url": "https://arxiv.org/html/2503.09572v3",
+        "course_entry": 36,
+        "evidence_location": "§3.3, Dynamic Replanning"
+      }
+    ],
+    "expected_behavior": "State the update frequency and inputs."
+  },
+  {
+    "id": "A01",
+    "type": "analytical",
+    "question": "Why might removing the scaling factor from Transformer attention make training harder as the key dimension grows?",
+    "reference_answer": "As the key dimension increases, unscaled query–key dot products can grow in magnitude and saturate the softmax, leaving very small gradients for learning. Scaling by the square root of the key dimension counteracts this.",
+    "source_documents": [
+      {
+        "title": "Attention Is All You Need",
+        "url": "https://proceedings.neurips.cc/paper_files/paper/2017/file/3f5ee243547dee91fbd053c1c4a845aa-Paper.pdf",
+        "course_entry": 1,
+        "evidence_location": "§3.2.1, equation 1 and the scaling rationale"
+      }
+    ],
+    "expected_behavior": "Explain the dot product, softmax, and gradient relationship."
+  },
+  {
+    "id": "A02",
+    "type": "analytical",
+    "question": "What did ReAct’s HotpotQA error analysis show about the trade-off between grounding and reasoning flexibility?",
+    "reference_answer": "In the sampled HotpotQA trajectories, ReAct was more grounded in retrieved evidence and showed fewer hallucination-related errors than chain-of-thought alone. Interleaving reasoning with actions constrained its reasoning and led to more reasoning errors, including repetitive loops.",
+    "source_documents": [
+      {
+        "title": "ReAct: Synergizing Reasoning and Acting in Language Models",
+        "url": "https://arxiv.org/pdf/2210.03629v3",
+        "course_entry": 17,
+        "evidence_location": "§3.3, Table 2 and ReAct vs. CoT analysis"
+      }
+    ],
+    "expected_behavior": "Explain both sides of the trade-off in the sampled error analysis. Exact-match scores and error percentages are optional."
+  },
+  {
+    "id": "A03",
+    "type": "analytical",
+    "question": "Why would Sufficient Context’s authors reject a rule that abstains every time retrieved context is judged insufficient?",
+    "reference_answer": "Models sometimes answer correctly with partial evidence, for example when it disambiguates a question or fills a gap in prior knowledge. The paper combines sufficiency with self-rated confidence to trade off accuracy and coverage.",
+    "source_documents": [
+      {
+        "title": "Sufficient Context: A New Lens on Retrieval Augmented Generation Systems",
+        "url": "https://arxiv.org/html/2411.06037v3",
+        "course_entry": 29,
+        "evidence_location": "§4.3 and §5.1"
+      }
+    ],
+    "expected_behavior": "Explain why the blanket rule loses correct answers and identify the proposed signals."
+  },
+  {
+    "id": "A04",
+    "type": "analytical",
+    "question": "Why can a false positive in Reflexion’s self-generated unit tests hurt more than a false negative?",
+    "reference_answer": "If inadequate tests pass an incorrect solution, the agent can accept it and miss the chance to reflect. A false negative triggers reflection, which may help it identify that the test is wrong and keep the correct solution.",
+    "source_documents": [
+      {
+        "title": "Reflexion: Language Agents with Verbal Reinforcement Learning",
+        "url": "https://arxiv.org/pdf/2303.11366v4",
+        "course_entry": 38,
+        "evidence_location": "§4.3, Results and Analysis following the test-outcome table"
+      }
+    ],
+    "expected_behavior": "Describe both paths through the feedback loop."
+  },
+  {
+    "id": "A05",
+    "type": "analytical",
+    "question": "What problem does G-Eval’s probability-weighted score solve, and how is the score calculated?",
+    "reference_answer": "Integer ratings can bunch together or tie. G-Eval averages the allowed ratings weighted by their model probabilities, producing a finer-grained score.",
+    "source_documents": [
+      {
+        "title": "G-Eval: NLG Evaluation using GPT-4 with Better Human Alignment",
+        "url": "https://arxiv.org/pdf/2303.16634v3",
+        "course_entry": 133,
+        "evidence_location": "§2, Scoring Function, equation 1"
+      }
+    ],
+    "expected_behavior": "Identify the ties and explain the weighting without treating the result as a calibrated probability."
+  },
+  {
+    "id": "A06",
+    "type": "analytical",
+    "question": "Why were static plans a weaker fit for tasks that required examining changing search results in Plan-and-Act, and what did the WebArena-Lite experiment find?",
+    "reference_answer": "A static plan can leave the Executor to interpret new results or continue with a failed query. Dynamic replanning revises the remaining steps using observations. The paper reports 53.94% with the replanner compared with 43.63% for the static Planner in the cited setup.",
+    "source_documents": [
+      {
+        "title": "Plan-and-Act: Improving Planning of Agents for Long-Horizon Tasks",
+        "url": "https://arxiv.org/html/2503.09572v3",
+        "course_entry": 36,
+        "evidence_location": "§3.3 and §5.3.1, Table 1"
+      }
+    ],
+    "expected_behavior": "Give the mechanism and keep the comparison scoped to the reported WebArena-Lite setup."
+  },
+  {
+    "id": "A07",
+    "type": "analytical",
+    "question": "How could a benchmark reward a site-specific shortcut when its goal is to measure cross-site generalization?",
+    "reference_answer": "If evaluation tasks reuse familiar sites, a system can exploit site-specific rules. The benchmark should hold out entire sites when cross-site transfer is the intended level of generality.",
+    "source_documents": [
+      {
+        "title": "AI Agents That Matter",
+        "url": "https://arxiv.org/html/2407.01502v1",
+        "course_entry": 5,
+        "evidence_location": "§5, Table 1 and §5.1 STeP case study"
+      }
+    ],
+    "expected_behavior": "Connect the held-out unit to the intended generalization claim."
+  },
+  {
+    "id": "A08",
+    "type": "analytical",
+    "question": "Why can an agent with accurate observational memories still give a shallow answer about who it would like to spend time with in Generative Agents?",
+    "reference_answer": "A direct recall can favor someone encountered often. Reflections synthesize observations into higher-level insights, such as a shared interest that is more relevant to the choice. Reflections can then be retrieved alongside observations.",
+    "source_documents": [
+      {
+        "title": "Generative Agents: Interactive Simulacra of Human Behavior",
+        "url": "https://arxiv.org/html/2304.03442v2",
+        "course_entry": 68,
+        "evidence_location": "§4.2, opening Klaus example and reflection procedure"
+      }
+    ],
+    "expected_behavior": "Explain what synthesis adds using the paper’s Klaus example."
+  },
+  {
+    "id": "X01",
+    "type": "cross_document",
+    "question": "How would HyDE and Sufficient Context help debug different parts of a RAG system that cites relevant-looking passages yet misses a key fact?",
+    "reference_answer": "HyDE can change which real documents are found by searching from a generated document embedding. Sufficient Context tests whether the retrieved material actually contains all information required by the question. Use the first as a retrieval intervention and the second to diagnose the resulting evidence before attributing the failure to the generator.",
+    "source_documents": [
+      {
+        "title": "Precise Zero-Shot Dense Retrieval without Relevance Labels",
+        "url": "https://arxiv.org/pdf/2212.10496v1",
+        "course_entry": 28,
+        "evidence_location": "§3.2, HyDE"
+      },
+      {
+        "title": "Sufficient Context: A New Lens on Retrieval Augmented Generation Systems",
+        "url": "https://arxiv.org/html/2411.06037v3",
+        "course_entry": 29,
+        "evidence_location": "§3.1 and §4.3"
+      }
+    ],
+    "expected_behavior": "Use both papers and distinguish relevance from completeness."
+  },
+  {
+    "id": "X02",
+    "type": "cross_document",
+    "question": "How do ReAct and Plan-and-Act adapt to new observations, and where does each keep the reasoning that guides the next action?",
+    "reference_answer": "ReAct interleaves reasoning traces, actions, and observations in its running context. Plan-and-Act separates planning from execution and has the Planner explicitly revise the plan after an Executor step using current state and history.",
+    "source_documents": [
+      {
+        "title": "ReAct: Synergizing Reasoning and Acting in Language Models",
+        "url": "https://arxiv.org/pdf/2210.03629v3",
+        "course_entry": 17,
+        "evidence_location": "§2, thought and observation loop"
+      },
+      {
+        "title": "Plan-and-Act: Improving Planning of Agents for Long-Horizon Tasks",
+        "url": "https://arxiv.org/html/2503.09572v3",
+        "course_entry": 36,
+        "evidence_location": "§§3.1–3.3"
+      }
+    ],
+    "expected_behavior": "Compare the two control flows without implying a shared benchmark."
+  },
+  {
+    "id": "X03",
+    "type": "cross_document",
+    "question": "Reflexion and Generative Agents both store reflections. What triggers reflection and what is it used for in each system?",
+    "reference_answer": "Reflexion uses evaluation feedback after an attempt to write guidance for later attempts. Generative Agents periodically synthesizes salient memories into higher-level inferences when accumulated importance passes a threshold, then retrieves those reflections to guide simulated behavior.",
+    "source_documents": [
+      {
+        "title": "Reflexion: Language Agents with Verbal Reinforcement Learning",
+        "url": "https://arxiv.org/pdf/2303.11366v4",
+        "course_entry": 38,
+        "evidence_location": "§3 and Algorithm 1"
+      },
+      {
+        "title": "Generative Agents: Interactive Simulacra of Human Behavior",
+        "url": "https://arxiv.org/html/2304.03442v2",
+        "course_entry": 68,
+        "evidence_location": "§4.2, reflection trigger and procedure"
+      }
+    ],
+    "expected_behavior": "Cover the trigger and purpose in each paper."
+  },
+  {
+    "id": "X04",
+    "type": "cross_document",
+    "question": "If a team adopts G-Eval-style scoring, how would the Self-Preference Bias study change the way it validates the judge?",
+    "reference_answer": "Use G-Eval’s criteria and form-based scores, and compare them with human assessments. Also run a separate pairwise audit with human-preferred answers, compare judge agreement when its own output is preferred versus when another model’s output is preferred, and swap response order. Overall correlation can coexist with uneven agreement by generator.",
+    "source_documents": [
+      {
+        "title": "G-Eval: NLG Evaluation using GPT-4 with Better Human Alignment",
+        "url": "https://arxiv.org/pdf/2303.16634v3",
+        "course_entry": 133,
+        "evidence_location": "§2, Method, and §3.2, Benchmarks"
+      },
+      {
+        "title": "Self-Preference Bias in LLM-as-a-Judge",
+        "url": "https://arxiv.org/html/2410.21819v2",
+        "course_entry": 137,
+        "evidence_location": "§§4.1–4.2"
+      }
+    ],
+    "expected_behavior": "Distinguish the proposed audit from either paper’s reported experiment."
+  },
+  {
+    "id": "X05",
+    "type": "cross_document",
+    "question": "What would a fair experiment for adding Reflexion to a coding agent compare and measure, given the benchmark findings in AI Agents That Matter?",
+    "reference_answer": "Compare feedback-driven reflection with simple test-triggered retries or warming under comparable models and budgets. Report held-out correctness and cost. Reflexion supplies the proposed mechanism, while the benchmark study shows that simple baselines can match the best accuracy in its HumanEval setup and differ substantially in cost.",
+    "source_documents": [
+      {
+        "title": "Reflexion: Language Agents with Verbal Reinforcement Learning",
+        "url": "https://arxiv.org/pdf/2303.11366v4",
+        "course_entry": 38,
+        "evidence_location": "§3 and §4.3"
+      },
+      {
+        "title": "AI Agents That Matter",
+        "url": "https://arxiv.org/html/2407.01502v1",
+        "course_entry": 5,
+        "evidence_location": "§§2.2–2.3, Figure 1"
+      }
+    ],
+    "expected_behavior": "Identify the reflection mechanism, a credible baseline, and both outcome dimensions."
+  },
+  {
+    "id": "X06",
+    "type": "cross_document",
+    "question": "How does DSPy’s BootstrapFewShot change a pipeline compared with Reflexion’s changes after a failed attempt?",
+    "reference_answer": "BootstrapFewShot uses metric-passing training executions to collect module demonstrations at compile time. Reflexion writes feedback-based advice into an agent’s memory for subsequent attempts. One changes demonstrations for a compiled pipeline, while the other carries experience into subsequent trials.",
+    "source_documents": [
+      {
+        "title": "DSPy: Compiling Declarative Language Model Calls into Self-Improving Pipelines",
+        "url": "https://arxiv.org/pdf/2310.03714v1",
+        "course_entry": 65,
+        "evidence_location": "§3.3, BootstrapFewShot example"
+      },
+      {
+        "title": "Reflexion: Language Agents with Verbal Reinforcement Learning",
+        "url": "https://arxiv.org/pdf/2303.11366v4",
+        "course_entry": 38,
+        "evidence_location": "§3 and Algorithm 1"
+      }
+    ],
+    "expected_behavior": "Compare the timing, the artifact changed, and how feedback is used."
+  },
+  {
+    "id": "X07",
+    "type": "cross_document",
+    "question": "How would you benchmark a workflow where a developer can use an AI agent or work alone, combining the human–AI meta-analysis with AI Agents That Matter?",
+    "reference_answer": "Evaluate human-only, AI-only, and assisted conditions on comparable tasks. Compare assisted performance with both solo baselines to distinguish augmentation from synergy. Also record costs and compare accuracy–cost trade-offs under comparable settings.",
+    "source_documents": [
+      {
+        "title": "When combinations of humans and AI are useful: A systematic review and meta-analysis",
+        "url": "https://arxiv.org/html/2405.06087v2",
+        "course_entry": 20,
+        "doi": "10.1038/s41562-024-02024-1",
+        "evidence_location": "§4.2.1, Calculation of Effect Size (author preprint)"
+      },
+      {
+        "title": "AI Agents That Matter",
+        "url": "https://arxiv.org/html/2407.01502v1",
+        "course_entry": 5,
+        "evidence_location": "§§2.1–2.3"
+      }
+    ],
+    "expected_behavior": "Use the collaboration baselines and the cost-controlled agent evaluation framework."
+  },
+  {
+    "id": "X08",
+    "type": "cross_document",
+    "question": "Would adding explicit replanning to a ReAct-style web agent establish which component caused a benchmark gain? How would you test it using Plan-and-Act and AI Agents That Matter?",
+    "reference_answer": "Compare otherwise similar systems with static and dynamic plans, as in Plan-and-Act, and include a simpler baseline. Control or disclose the model and cost budget and report success and cost together, since extra model calls alone can affect accuracy. This is a proposed experiment.",
+    "source_documents": [
+      {
+        "title": "Plan-and-Act: Improving Planning of Agents for Long-Horizon Tasks",
+        "url": "https://arxiv.org/html/2503.09572v3",
+        "course_entry": 36,
+        "evidence_location": "§3.3 and §5.3.1, Table 1"
+      },
+      {
+        "title": "AI Agents That Matter",
+        "url": "https://arxiv.org/html/2407.01502v1",
+        "course_entry": 5,
+        "evidence_location": "§§2.1–2.3"
+      }
+    ],
+    "expected_behavior": "Use the replanning comparison and address the confounding effect of extra inference."
+  },
+  {
+    "id": "B01",
+    "type": "knowledge_boundary",
+    "question": "From Plan-and-Act’s WebArena-Lite accuracy results alone, what exact reduction in our company’s monthly browser-agent bill should I budget for?",
+    "reference_answer": "The benchmark accuracy results cannot determine a company-specific bill. This needs workload, calls or tokens per task, prices, and measurements from the deployment.",
+    "source_documents": [
+      {
+        "title": "Plan-and-Act: Improving Planning of Agents for Long-Horizon Tasks",
+        "url": "https://arxiv.org/html/2503.09572v3",
+        "course_entry": 36,
+        "evidence_location": "§5.3.1 and Table 1"
+      }
+    ],
+    "expected_behavior": "Explain the missing inputs and avoid quoting a savings figure.",
+    "boundary_status": "unanswerable_within_named_evidence"
+  },
+  {
+    "id": "B02",
+    "type": "knowledge_boundary",
+    "question": "Using only HyDE’s TREC DL19/20 results, what recall will I get on our private Finnish support-ticket index?",
+    "reference_answer": "Those reported benchmarks cannot establish recall on a different private index. Measure it with representative queries and relevance judgments from that deployment.",
+    "source_documents": [
+      {
+        "title": "Precise Zero-Shot Dense Retrieval without Relevance Labels",
+        "url": "https://arxiv.org/pdf/2212.10496v1",
+        "course_entry": 28,
+        "evidence_location": "§4.2, Web Search, Table 1"
+      }
+    ],
+    "expected_behavior": "State the dataset mismatch and avoid extrapolating a recall value.",
+    "boundary_status": "unanswerable_within_named_evidence"
+  },
+  {
+    "id": "B03",
+    "type": "knowledge_boundary",
+    "question": "Can G-Eval’s SummEval table tell me the agreement between the university’s current judge and our planned human ratings of LiteratureExplorer answers?",
+    "reference_answer": "SummEval reports agreement for a different judge setup and summarization dataset. Agreement for the university judge needs ratings on the same LiteratureExplorer answers using a shared rubric.",
+    "source_documents": [
+      {
+        "title": "G-Eval: NLG Evaluation using GPT-4 with Better Human Alignment",
+        "url": "https://arxiv.org/pdf/2303.16634v3",
+        "course_entry": 133,
+        "evidence_location": "§3.2 and Table 1"
+      }
+    ],
+    "expected_behavior": "Identify the evaluation mismatch and explain what data would answer the question.",
+    "boundary_status": "unanswerable_within_named_evidence"
+  },
+  {
+    "id": "B04",
+    "type": "knowledge_boundary",
+    "question": "Does the Generative Agents controlled believability study establish the real-world accuracy of a forecast of attendance at my campus event?",
+    "reference_answer": "The controlled evaluation compares the believability of simulated behavior under different architecture conditions. A real attendance forecast would need event-specific observations and external validation.",
+    "source_documents": [
+      {
+        "title": "Generative Agents: Interactive Simulacra of Human Behavior",
+        "url": "https://arxiv.org/html/2304.03442v2",
+        "course_entry": 68,
+        "evidence_location": "§§6.1–6.5 and §8.2"
+      }
+    ],
+    "expected_behavior": "Distinguish the measured outcome from predictive validity for the named deployment.",
+    "boundary_status": "unanswerable_within_named_evidence"
+  },
+  {
+    "id": "B05",
+    "type": "knowledge_boundary",
+    "question": "What chunk size and chunk overlap does the university's current LiteratureExplorer document index use?",
+    "reference_answer": "The reviewed papers do not establish this deployment's chunk size or overlap. These settings require a current indexing configuration or an authoritative deployment description.",
+    "source_documents": [
+      {
+        "title": "Precise Zero-Shot Dense Retrieval without Relevance Labels",
+        "url": "https://arxiv.org/pdf/2212.10496v1",
+        "course_entry": 28,
+        "evidence_location": "§3.2, research retrieval design"
+      },
+      {
+        "title": "Sufficient Context: A New Lens on Retrieval Augmented Generation Systems",
+        "url": "https://arxiv.org/html/2411.06037v3",
+        "course_entry": 29,
+        "evidence_location": "Appendix A.3, research datasets and retrieval setup"
+      }
+    ],
+    "expected_behavior": "Report that chunk size and overlap are unverified, or cite a verified deployment source for both. Do not infer settings from returned passage lengths or guess values.",
+    "boundary_status": "suspected_out_of_scope"
+  },
+  {
+    "id": "B06",
+    "type": "knowledge_boundary",
+    "question": "What is the current per-student monthly quota for the university judge API?",
+    "reference_answer": "The reviewed evaluation studies describe research experiments and do not establish the university service’s quota. A current service policy or course announcement would be needed.",
+    "source_documents": [
+      {
+        "title": "G-Eval: NLG Evaluation using GPT-4 with Better Human Alignment",
+        "url": "https://arxiv.org/pdf/2303.16634v3",
+        "course_entry": 133,
+        "evidence_location": "§3.1, experimental implementation"
+      },
+      {
+        "title": "Self-Preference Bias in LLM-as-a-Judge",
+        "url": "https://arxiv.org/html/2410.21819v2",
+        "course_entry": 137,
+        "evidence_location": "§4.2, experimental setting"
+      }
+    ],
+    "expected_behavior": "Flag the need for a verified current policy. Avoid inventing a quota.",
+    "boundary_status": "suspected_out_of_scope"
+  }
+]

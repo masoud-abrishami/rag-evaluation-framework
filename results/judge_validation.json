@@ -1,0 +1,596 @@
+{
+  "real_sample_ids": [
+    "F01",
+    "F03",
+    "A01",
+    "A04",
+    "X03",
+    "X08"
+  ],
+  "real_samples": [
+    {
+      "id": "F01",
+      "metric": "context_precision_with_reference",
+      "primary": {
+        "status": "ok",
+        "value": 0.4499999999775,
+        "reason": null
+      },
+      "secondary": {
+        "status": "ok",
+        "value": 0.4499999999775,
+        "reason": null
+      }
+    },
+    {
+      "id": "F01",
+      "metric": "context_recall",
+      "primary": {
+        "status": "ok",
+        "value": 1.0,
+        "reason": null
+      },
+      "secondary": {
+        "status": "ok",
+        "value": 1.0,
+        "reason": null
+      }
+    },
+    {
+      "id": "F01",
+      "metric": "faithfulness",
+      "primary": {
+        "status": "ok",
+        "value": 1.0,
+        "reason": null
+      },
+      "secondary": {
+        "status": "ok",
+        "value": 1.0,
+        "reason": null
+      }
+    },
+    {
+      "id": "F01",
+      "metric": "factual_correctness_f1",
+      "primary": {
+        "status": "ok",
+        "value": 0.0,
+        "reason": null
+      },
+      "secondary": {
+        "status": "ok",
+        "value": 0.0,
+        "reason": null
+      }
+    },
+    {
+      "id": "F03",
+      "metric": "context_precision_with_reference",
+      "primary": {
+        "status": "ok",
+        "value": 0.99999999995,
+        "reason": null
+      },
+      "secondary": {
+        "status": "ok",
+        "value": 0.9999999999,
+        "reason": null
+      }
+    },
+    {
+      "id": "F03",
+      "metric": "context_recall",
+      "primary": {
+        "status": "ok",
+        "value": 1.0,
+        "reason": null
+      },
+      "secondary": {
+        "status": "ok",
+        "value": 1.0,
+        "reason": null
+      }
+    },
+    {
+      "id": "F03",
+      "metric": "faithfulness",
+      "primary": {
+        "status": "ok",
+        "value": 1.0,
+        "reason": null
+      },
+      "secondary": {
+        "status": "ok",
+        "value": 1.0,
+        "reason": null
+      }
+    },
+    {
+      "id": "F03",
+      "metric": "factual_correctness_f1",
+      "primary": {
+        "status": "ok",
+        "value": 0.5,
+        "reason": null
+      },
+      "secondary": {
+        "status": "ok",
+        "value": 0.0,
+        "reason": null
+      }
+    },
+    {
+      "id": "A01",
+      "metric": "context_precision_with_reference",
+      "primary": {
+        "status": "ok",
+        "value": 0.0,
+        "reason": null
+      },
+      "secondary": {
+        "status": "ok",
+        "value": 0.0,
+        "reason": null
+      }
+    },
+    {
+      "id": "A01",
+      "metric": "context_recall",
+      "primary": {
+        "status": "ok",
+        "value": 0.0,
+        "reason": null
+      },
+      "secondary": {
+        "status": "ok",
+        "value": 0.0,
+        "reason": null
+      }
+    },
+    {
+      "id": "A01",
+      "metric": "faithfulness",
+      "primary": {
+        "status": "ok",
+        "value": 0.0,
+        "reason": null
+      },
+      "secondary": {
+        "status": "ok",
+        "value": 0.0,
+        "reason": null
+      }
+    },
+    {
+      "id": "A01",
+      "metric": "factual_correctness_f1",
+      "primary": {
+        "status": "undefined",
+        "value": null,
+        "reason": "no_claims_to_score"
+      },
+      "secondary": {
+        "status": "ok",
+        "value": 0.0,
+        "reason": null
+      }
+    },
+    {
+      "id": "A04",
+      "metric": "context_precision_with_reference",
+      "primary": {
+        "status": "ok",
+        "value": 0.9999999999,
+        "reason": null
+      },
+      "secondary": {
+        "status": "ok",
+        "value": 0.8333333332916666,
+        "reason": null
+      }
+    },
+    {
+      "id": "A04",
+      "metric": "context_recall",
+      "primary": {
+        "status": "ok",
+        "value": 1.0,
+        "reason": null
+      },
+      "secondary": {
+        "status": "ok",
+        "value": 1.0,
+        "reason": null
+      }
+    },
+    {
+      "id": "A04",
+      "metric": "faithfulness",
+      "primary": {
+        "status": "ok",
+        "value": 1.0,
+        "reason": null
+      },
+      "secondary": {
+        "status": "ok",
+        "value": 0.8571428571428571,
+        "reason": null
+      }
+    },
+    {
+      "id": "A04",
+      "metric": "factual_correctness_f1",
+      "primary": {
+        "status": "ok",
+        "value": 0.5,
+        "reason": null
+      },
+      "secondary": {
+        "status": "ok",
+        "value": 0.8,
+        "reason": null
+      }
+    },
+    {
+      "id": "X03",
+      "metric": "context_precision_with_reference",
+      "primary": {
+        "status": "ok",
+        "value": 0.0,
+        "reason": null
+      },
+      "secondary": {
+        "status": "ok",
+        "value": 0.0,
+        "reason": null
+      }
+    },
+    {
+      "id": "X03",
+      "metric": "context_recall",
+      "primary": {
+        "status": "ok",
+        "value": 0.5,
+        "reason": null
+      },
+      "secondary": {
+        "status": "ok",
+        "value": 0.5,
+        "reason": null
+      }
+    },
+    {
+      "id": "X03",
+      "metric": "faithfulness",
+      "primary": {
+        "status": "ok",
+        "value": 0.9375,
+        "reason": null
+      },
+      "secondary": {
+        "status": "ok",
+        "value": 1.0,
+        "reason": null
+      }
+    },
+    {
+      "id": "X03",
+      "metric": "factual_correctness_f1",
+      "primary": {
+        "status": "ok",
+        "value": 0.35,
+        "reason": null
+      },
+      "secondary": {
+        "status": "ok",
+        "value": 0.18,
+        "reason": null
+      }
+    },
+    {
+      "id": "X08",
+      "metric": "context_precision_with_reference",
+      "primary": {
+        "status": "ok",
+        "value": 0.0,
+        "reason": null
+      },
+      "secondary": {
+        "status": "ok",
+        "value": 0.5888888888692593,
+        "reason": null
+      }
+    },
+    {
+      "id": "X08",
+      "metric": "context_recall",
+      "primary": {
+        "status": "ok",
+        "value": 0.0,
+        "reason": null
+      },
+      "secondary": {
+        "status": "ok",
+        "value": 0.0,
+        "reason": null
+      }
+    },
+    {
+      "id": "X08",
+      "metric": "faithfulness",
+      "primary": {
+        "status": "ok",
+        "value": 0.36363636363636365,
+        "reason": null
+      },
+      "secondary": {
+        "status": "ok",
+        "value": 0.5,
+        "reason": null
+      }
+    },
+    {
+      "id": "X08",
+      "metric": "factual_correctness_f1",
+      "primary": {
+        "status": "ok",
+        "value": 0.35,
+        "reason": null
+      },
+      "secondary": {
+        "status": "ok",
+        "value": 0.14,
+        "reason": null
+      }
+    }
+  ],
+  "agreement": {
+    "context_precision_with_reference": {
+      "paired_valid_count": 6,
+      "same_status_count": 6,
+      "exact_within_1e_8": 4,
+      "within_0_10": 4,
+      "mean_absolute_difference": 0.12592592592126545,
+      "mean_secondary_minus_primary": 0.07037037036848764
+    },
+    "context_recall": {
+      "paired_valid_count": 6,
+      "same_status_count": 6,
+      "exact_within_1e_8": 6,
+      "within_0_10": 6,
+      "mean_absolute_difference": 0.0,
+      "mean_secondary_minus_primary": 0.0
+    },
+    "faithfulness": {
+      "paired_valid_count": 6,
+      "same_status_count": 6,
+      "exact_within_1e_8": 3,
+      "within_0_10": 4,
+      "mean_absolute_difference": 0.05695346320346321,
+      "mean_secondary_minus_primary": 0.009334415584415575
+    },
+    "factual_correctness_f1": {
+      "paired_valid_count": 5,
+      "same_status_count": 5,
+      "exact_within_1e_8": 1,
+      "within_0_10": 1,
+      "mean_absolute_difference": 0.236,
+      "mean_secondary_minus_primary": -0.11599999999999998
+    }
+  },
+  "controlled_inputs": {
+    "C01": {
+      "design": "fully_correct_and_supported",
+      "user_input": "How long are logs kept, and how many replicas run?",
+      "reference": "The service retains logs for seven days and runs two replicas.",
+      "response": "The service retains logs for seven days and runs two replicas.",
+      "retrieval_contexts": [
+        "The service retains logs for seven days.",
+        "The service runs two replicas."
+      ],
+      "generation_contexts": [
+        "The service retains logs for seven days.",
+        "The service runs two replicas."
+      ]
+    },
+    "C02": {
+      "design": "incomplete_but_supported",
+      "user_input": "How long are logs kept, and how many replicas run?",
+      "reference": "The service retains logs for seven days and runs two replicas.",
+      "response": "The service retains logs for seven days.",
+      "retrieval_contexts": [
+        "The service retains logs for seven days.",
+        "The service runs two replicas."
+      ],
+      "generation_contexts": [
+        "The service retains logs for seven days.",
+        "The service runs two replicas."
+      ]
+    },
+    "C03": {
+      "design": "contains_contradicted_claim",
+      "user_input": "How long are logs kept, and how many replicas run?",
+      "reference": "The service retains logs for seven days and runs two replicas.",
+      "response": "The service retains logs for seven days and runs four replicas.",
+      "retrieval_contexts": [
+        "The service retains logs for seven days.",
+        "The service runs two replicas."
+      ],
+      "generation_contexts": [
+        "The service retains logs for seven days.",
+        "The service runs two replicas."
+      ]
+    }
+  },
+  "controlled_scores": [
+    {
+      "id": "C01",
+      "metric": "context_precision_with_reference",
+      "primary": {
+        "status": "ok",
+        "value": 0.0,
+        "reason": null
+      },
+      "secondary": {
+        "status": "ok",
+        "value": 0.99999999995,
+        "reason": null
+      }
+    },
+    {
+      "id": "C01",
+      "metric": "context_recall",
+      "primary": {
+        "status": "ok",
+        "value": 1.0,
+        "reason": null
+      },
+      "secondary": {
+        "status": "ok",
+        "value": 1.0,
+        "reason": null
+      }
+    },
+    {
+      "id": "C01",
+      "metric": "faithfulness",
+      "primary": {
+        "status": "ok",
+        "value": 1.0,
+        "reason": null
+      },
+      "secondary": {
+        "status": "ok",
+        "value": 1.0,
+        "reason": null
+      }
+    },
+    {
+      "id": "C01",
+      "metric": "factual_correctness_f1",
+      "primary": {
+        "status": "ok",
+        "value": 1.0,
+        "reason": null
+      },
+      "secondary": {
+        "status": "ok",
+        "value": 1.0,
+        "reason": null
+      }
+    },
+    {
+      "id": "C02",
+      "metric": "context_precision_with_reference",
+      "primary": {
+        "status": "ok",
+        "value": 0.0,
+        "reason": null
+      },
+      "secondary": {
+        "status": "ok",
+        "value": 0.99999999995,
+        "reason": null
+      }
+    },
+    {
+      "id": "C02",
+      "metric": "context_recall",
+      "primary": {
+        "status": "ok",
+        "value": 1.0,
+        "reason": null
+      },
+      "secondary": {
+        "status": "ok",
+        "value": 1.0,
+        "reason": null
+      }
+    },
+    {
+      "id": "C02",
+      "metric": "faithfulness",
+      "primary": {
+        "status": "ok",
+        "value": 1.0,
+        "reason": null
+      },
+      "secondary": {
+        "status": "ok",
+        "value": 1.0,
+        "reason": null
+      }
+    },
+    {
+      "id": "C02",
+      "metric": "factual_correctness_f1",
+      "primary": {
+        "status": "ok",
+        "value": 0.67,
+        "reason": null
+      },
+      "secondary": {
+        "status": "ok",
+        "value": 0.67,
+        "reason": null
+      }
+    },
+    {
+      "id": "C03",
+      "metric": "context_precision_with_reference",
+      "primary": {
+        "status": "ok",
+        "value": 0.0,
+        "reason": null
+      },
+      "secondary": {
+        "status": "ok",
+        "value": 0.99999999995,
+        "reason": null
+      }
+    },
+    {
+      "id": "C03",
+      "metric": "context_recall",
+      "primary": {
+        "status": "ok",
+        "value": 1.0,
+        "reason": null
+      },
+      "secondary": {
+        "status": "ok",
+        "value": 1.0,
+        "reason": null
+      }
+    },
+    {
+      "id": "C03",
+      "metric": "faithfulness",
+      "primary": {
+        "status": "ok",
+        "value": 0.5,
+        "reason": null
+      },
+      "secondary": {
+        "status": "ok",
+        "value": 0.5,
+        "reason": null
+      }
+    },
+    {
+      "id": "C03",
+      "metric": "factual_correctness_f1",
+      "primary": {
+        "status": "ok",
+        "value": 0.5,
+        "reason": null
+      },
+      "secondary": {
+        "status": "ok",
+        "value": 0.5,
+        "reason": null
+      }
+    }
+  ]
+}

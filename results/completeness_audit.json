@@ -1,0 +1,23 @@
+{
+  "answerable_questions_expected": 24,
+  "answerable_questions_with_all_metric_records": 24,
+  "preserved_benchmark_target_responses": 48,
+  "metric_counts": {
+    "ok": 91,
+    "failed": 0,
+    "undefined": 5,
+    "inapplicable": 0
+  },
+  "missing_metric_slots": 0,
+  "boundary_responses": 6,
+  "boundary_assessments": 6,
+  "black_box_checks": {
+    "latency": 2,
+    "invalid_inputs": 6,
+    "sampled_papers": 12,
+    "paraphrase_pairs": 5,
+    "boundary_questions": 6
+  },
+  "raw_system_test_response_count": 22,
+  "final_dataset_matches_snapshot": true
+}

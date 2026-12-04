@@ -1,0 +1,39 @@
+{
+  "overall": {
+    "questions": 24,
+    "successful_generation_http_responses": 24,
+    "bare_abstention_count": 5,
+    "bare_abstention_ids": [
+      "A01",
+      "A08",
+      "X01",
+      "X02",
+      "X06"
+    ]
+  },
+  "direct_factual": {
+    "questions": 8,
+    "successful_generation_http_responses": 8,
+    "bare_abstention_count": 0,
+    "bare_abstention_ids": []
+  },
+  "analytical": {
+    "questions": 8,
+    "successful_generation_http_responses": 8,
+    "bare_abstention_count": 2,
+    "bare_abstention_ids": [
+      "A01",
+      "A08"
+    ]
+  },
+  "cross_document": {
+    "questions": 8,
+    "successful_generation_http_responses": 8,
+    "bare_abstention_count": 3,
+    "bare_abstention_ids": [
+      "X01",
+      "X02",
+      "X06"
+    ]
+  }
+}

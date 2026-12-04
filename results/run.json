@@ -1,0 +1,7 @@
+{
+  "dataset_sha256": "58b31d44e2b35c7af49ad74a7254400ac399d2190230227752aee09da18ec335",
+  "ragas_version": "0.4.4",
+  "python_version": "3.12.14",
+  "judge_model": "[redacted-provider-metadata]",
+  "method_version": 1
+}

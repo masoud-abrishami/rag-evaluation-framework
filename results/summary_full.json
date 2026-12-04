@@ -1,0 +1,138 @@
+{
+  "overall": {
+    "context_precision_with_reference": {
+      "mean": 0.41516203701803917,
+      "valid_count": 24,
+      "zero_count": 11,
+      "failed_count": 0,
+      "undefined_count": 0,
+      "inapplicable_count": 0
+    },
+    "context_recall": {
+      "mean": 0.6458333333333334,
+      "valid_count": 24,
+      "zero_count": 4,
+      "failed_count": 0,
+      "undefined_count": 0,
+      "inapplicable_count": 0
+    },
+    "faithfulness": {
+      "mean": 0.6591808025911287,
+      "valid_count": 24,
+      "zero_count": 5,
+      "failed_count": 0,
+      "undefined_count": 0,
+      "inapplicable_count": 0
+    },
+    "factual_correctness_f1": {
+      "mean": 0.2657894736842105,
+      "valid_count": 19,
+      "zero_count": 7,
+      "failed_count": 0,
+      "undefined_count": 5,
+      "inapplicable_count": 0
+    }
+  },
+  "direct_factual": {
+    "context_precision_with_reference": {
+      "mean": 0.7241319444175159,
+      "valid_count": 8,
+      "zero_count": 1,
+      "failed_count": 0,
+      "undefined_count": 0,
+      "inapplicable_count": 0
+    },
+    "context_recall": {
+      "mean": 0.875,
+      "valid_count": 8,
+      "zero_count": 1,
+      "failed_count": 0,
+      "undefined_count": 0,
+      "inapplicable_count": 0
+    },
+    "faithfulness": {
+      "mean": 0.9166666666666666,
+      "valid_count": 8,
+      "zero_count": 0,
+      "failed_count": 0,
+      "undefined_count": 0,
+      "inapplicable_count": 0
+    },
+    "factual_correctness_f1": {
+      "mean": 0.2875,
+      "valid_count": 8,
+      "zero_count": 3,
+      "failed_count": 0,
+      "undefined_count": 0,
+      "inapplicable_count": 0
+    }
+  },
+  "analytical": {
+    "context_precision_with_reference": {
+      "mean": 0.49010416663972656,
+      "valid_count": 8,
+      "zero_count": 3,
+      "failed_count": 0,
+      "undefined_count": 0,
+      "inapplicable_count": 0
+    },
+    "context_recall": {
+      "mean": 0.7708333333333334,
+      "valid_count": 8,
+      "zero_count": 1,
+      "failed_count": 0,
+      "undefined_count": 0,
+      "inapplicable_count": 0
+    },
+    "faithfulness": {
+      "mean": 0.734375,
+      "valid_count": 8,
+      "zero_count": 2,
+      "failed_count": 0,
+      "undefined_count": 0,
+      "inapplicable_count": 0
+    },
+    "factual_correctness_f1": {
+      "mean": 0.3,
+      "valid_count": 6,
+      "zero_count": 3,
+      "failed_count": 0,
+      "undefined_count": 2,
+      "inapplicable_count": 0
+    }
+  },
+  "cross_document": {
+    "context_precision_with_reference": {
+      "mean": 0.031249999996875,
+      "valid_count": 8,
+      "zero_count": 7,
+      "failed_count": 0,
+      "undefined_count": 0,
+      "inapplicable_count": 0
+    },
+    "context_recall": {
+      "mean": 0.29166666666666663,
+      "valid_count": 8,
+      "zero_count": 2,
+      "failed_count": 0,
+      "undefined_count": 0,
+      "inapplicable_count": 0
+    },
+    "faithfulness": {
+      "mean": 0.3265007411067194,
+      "valid_count": 8,
+      "zero_count": 3,
+      "failed_count": 0,
+      "undefined_count": 0,
+      "inapplicable_count": 0
+    },
+    "factual_correctness_f1": {
+      "mean": 0.19,
+      "valid_count": 5,
+      "zero_count": 1,
+      "failed_count": 0,
+      "undefined_count": 3,
+      "inapplicable_count": 0
+    }
+  }
+}

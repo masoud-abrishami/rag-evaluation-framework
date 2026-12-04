@@ -1,0 +1,1088 @@
+{
+  "latency": {
+    "retrieval": {
+      "sample_size": 24,
+      "median_seconds": 0.5158517999952892,
+      "p95_seconds": 0.5738375149972853,
+      "iqr_seconds": 0.05493985001521651,
+      "min_seconds": 0.4214621999999508,
+      "max_seconds": 0.584774799994193
+    },
+    "generation": {
+      "sample_size": 24,
+      "median_seconds": 1.0944055500003742,
+      "p95_seconds": 2.8218092050025008,
+      "iqr_seconds": 0.37622227499377914,
+      "min_seconds": 0.7471729000099003,
+      "max_seconds": 4.128255399991758
+    }
+  },
+  "error_handling": [
+    {
+      "id": "invalid_empty_query",
+      "type": "invalid_input",
+      "operation": "retrieval",
+      "question": null,
+      "status_code": 400,
+      "duration_seconds": 0.19038960000034422,
+      "cached": false,
+      "status": "ok",
+      "payload": {
+        "query": ""
+      },
+      "rejected_with_4xx": true
+    },
+    {
+      "id": "invalid_missing_query",
+      "type": "invalid_input",
+      "operation": "retrieval",
+      "question": null,
+      "status_code": 400,
+      "duration_seconds": 0.23586519999662414,
+      "cached": false,
+      "status": "ok",
+      "payload": {},
+      "rejected_with_4xx": true
+    },
+    {
+      "id": "invalid_wrong_query_type",
+      "type": "invalid_input",
+      "operation": "retrieval",
+      "question": null,
+      "status_code": 200,
+      "duration_seconds": 0.5275178999872878,
+      "cached": false,
+      "status": "ok",
+      "payload": {
+        "query": 123
+      },
+      "rejected_with_4xx": false
+    },
+    {
+      "id": "invalid_empty_messages",
+      "type": "invalid_input",
+      "operation": "generation",
+      "question": null,
+      "status_code": 400,
+      "duration_seconds": 0.15728270000545308,
+      "cached": false,
+      "status": "ok",
+      "payload": {
+        "messages": []
+      },
+      "rejected_with_4xx": true
+    },
+    {
+      "id": "invalid_missing_messages",
+      "type": "invalid_input",
+      "operation": "generation",
+      "question": null,
+      "status_code": 400,
+      "duration_seconds": 0.17831960000330582,
+      "cached": false,
+      "status": "ok",
+      "payload": {},
+      "rejected_with_4xx": true
+    },
+    {
+      "id": "invalid_wrong_messages_type",
+      "type": "invalid_input",
+      "operation": "generation",
+      "question": null,
+      "status_code": 502,
+      "duration_seconds": 0.0581718000175897,
+      "cached": false,
+      "status": "ok",
+      "payload": {
+        "messages": 123
+      },
+      "rejected_with_4xx": false
+    }
+  ],
+  "document_coverage": [
+    {
+      "source": {
+        "title": "Attention Is All You Need",
+        "url": "https://proceedings.neurips.cc/paper_files/paper/2017/file/3f5ee243547dee91fbd053c1c4a845aa-Paper.pdf",
+        "course_entry": 1,
+        "evidence_location": "§3.2.1, equation 1 and the scaling rationale"
+      },
+      "expected_question_ids": [
+        "F01",
+        "A01"
+      ],
+      "retrieval_hits": {
+        "F01": [
+          {
+            "rank": 1,
+            "match": "title"
+          },
+          {
+            "rank": 2,
+            "match": "title"
+          },
+          {
+            "rank": 5,
+            "match": "title"
+          }
+        ],
+        "A01": [
+          {
+            "rank": 1,
+            "match": "title"
+          },
+          {
+            "rank": 4,
+            "match": "title"
+          }
+        ]
+      },
+      "found_on_expected_questions": [
+        "A01",
+        "F01"
+      ]
+    },
+    {
+      "source": {
+        "title": "AI Agents That Matter",
+        "url": "https://arxiv.org/html/2407.01502v1",
+        "course_entry": 5,
+        "evidence_location": "§§2.1–2.3"
+      },
+      "expected_question_ids": [
+        "A07",
+        "X05",
+        "X07",
+        "X08"
+      ],
+      "retrieval_hits": {
+        "A07": [
+          {
+            "rank": 1,
+            "match": "title"
+          },
+          {
+            "rank": 2,
+            "match": "title"
+          },
+          {
+            "rank": 5,
+            "match": "title"
+          }
+        ],
+        "X05": [
+          {
+            "rank": 1,
+            "match": "title"
+          },
+          {
+            "rank": 3,
+            "match": "title"
+          }
+        ],
+        "X06": [
+          {
+            "rank": 1,
+            "match": "title"
+          }
+        ],
+        "X07": [
+          {
+            "rank": 1,
+            "match": "title"
+          },
+          {
+            "rank": 3,
+            "match": "title"
+          },
+          {
+            "rank": 4,
+            "match": "title"
+          }
+        ]
+      },
+      "found_on_expected_questions": [
+        "A07",
+        "X05",
+        "X07"
+      ]
+    },
+    {
+      "source": {
+        "title": "ReAct: Synergizing Reasoning and Acting in Language Models",
+        "url": "https://arxiv.org/pdf/2210.03629v3",
+        "course_entry": 17,
+        "evidence_location": "§2, thought and observation loop"
+      },
+      "expected_question_ids": [
+        "A02",
+        "X02"
+      ],
+      "retrieval_hits": {
+        "A02": [
+          {
+            "rank": 1,
+            "match": "title"
+          },
+          {
+            "rank": 2,
+            "match": "title"
+          },
+          {
+            "rank": 4,
+            "match": "title"
+          },
+          {
+            "rank": 5,
+            "match": "title"
+          }
+        ],
+        "X02": [
+          {
+            "rank": 1,
+            "match": "title"
+          },
+          {
+            "rank": 2,
+            "match": "title"
+          },
+          {
+            "rank": 4,
+            "match": "title"
+          },
+          {
+            "rank": 5,
+            "match": "title"
+          }
+        ]
+      },
+      "found_on_expected_questions": [
+        "A02",
+        "X02"
+      ]
+    },
+    {
+      "source": {
+        "title": "When combinations of humans and AI are useful: A systematic review and meta-analysis",
+        "url": "https://arxiv.org/html/2405.06087v2",
+        "course_entry": 20,
+        "doi": "10.1038/s41562-024-02024-1",
+        "evidence_location": "§4.2.1, Calculation of Effect Size (author preprint)"
+      },
+      "expected_question_ids": [
+        "F05",
+        "X07"
+      ],
+      "retrieval_hits": {
+        "F05": [
+          {
+            "rank": 1,
+            "match": "title"
+          },
+          {
+            "rank": 2,
+            "match": "title"
+          },
+          {
+            "rank": 3,
+            "match": "title"
+          },
+          {
+            "rank": 4,
+            "match": "title"
+          },
+          {
+            "rank": 5,
+            "match": "title"
+          }
+        ]
+      },
+      "found_on_expected_questions": [
+        "F05"
+      ]
+    },
+    {
+      "source": {
+        "title": "Precise Zero-Shot Dense Retrieval without Relevance Labels",
+        "url": "https://arxiv.org/pdf/2212.10496v1",
+        "course_entry": 28,
+        "evidence_location": "§3.2, HyDE"
+      },
+      "expected_question_ids": [
+        "F02",
+        "X01"
+      ],
+      "retrieval_hits": {
+        "F02": [
+          {
+            "rank": 1,
+            "match": "title"
+          },
+          {
+            "rank": 2,
+            "match": "title"
+          },
+          {
+            "rank": 3,
+            "match": "title"
+          },
+          {
+            "rank": 4,
+            "match": "title"
+          },
+          {
+            "rank": 5,
+            "match": "title"
+          }
+        ]
+      },
+      "found_on_expected_questions": [
+        "F02"
+      ]
+    },
+    {
+      "source": {
+        "title": "Sufficient Context: A New Lens on Retrieval Augmented Generation Systems",
+        "url": "https://arxiv.org/html/2411.06037v3",
+        "course_entry": 29,
+        "evidence_location": "§3.1 and §4.3"
+      },
+      "expected_question_ids": [
+        "A03",
+        "X01"
+      ],
+      "retrieval_hits": {
+        "A03": [
+          {
+            "rank": 1,
+            "match": "course_entry_and_title_prefix"
+          },
+          {
+            "rank": 2,
+            "match": "course_entry_and_title_prefix"
+          },
+          {
+            "rank": 3,
+            "match": "course_entry_and_title_prefix"
+          },
+          {
+            "rank": 4,
+            "match": "course_entry_and_title_prefix"
+          },
+          {
+            "rank": 5,
+            "match": "course_entry_and_title_prefix"
+          }
+        ],
+        "X01": [
+          {
+            "rank": 1,
+            "match": "course_entry_and_title_prefix"
+          },
+          {
+            "rank": 2,
+            "match": "course_entry_and_title_prefix"
+          },
+          {
+            "rank": 3,
+            "match": "course_entry_and_title_prefix"
+          },
+          {
+            "rank": 4,
+            "match": "course_entry_and_title_prefix"
+          },
+          {
+            "rank": 5,
+            "match": "course_entry_and_title_prefix"
+          }
+        ]
+      },
+      "found_on_expected_questions": [
+        "A03",
+        "X01"
+      ]
+    },
+    {
+      "source": {
+        "title": "Plan-and-Act: Improving Planning of Agents for Long-Horizon Tasks",
+        "url": "https://arxiv.org/html/2503.09572v3",
+        "course_entry": 36,
+        "evidence_location": "§3.3 and §5.3.1, Table 1"
+      },
+      "expected_question_ids": [
+        "F08",
+        "A06",
+        "X02",
+        "X08"
+      ],
+      "retrieval_hits": {
+        "F08": [
+          {
+            "rank": 1,
+            "match": "title"
+          },
+          {
+            "rank": 2,
+            "match": "title"
+          },
+          {
+            "rank": 3,
+            "match": "title"
+          },
+          {
+            "rank": 4,
+            "match": "title"
+          },
+          {
+            "rank": 5,
+            "match": "title"
+          }
+        ],
+        "A06": [
+          {
+            "rank": 1,
+            "match": "title"
+          },
+          {
+            "rank": 2,
+            "match": "title"
+          },
+          {
+            "rank": 3,
+            "match": "title"
+          },
+          {
+            "rank": 4,
+            "match": "title"
+          },
+          {
+            "rank": 5,
+            "match": "title"
+          }
+        ],
+        "X08": [
+          {
+            "rank": 2,
+            "match": "title"
+          },
+          {
+            "rank": 3,
+            "match": "title"
+          },
+          {
+            "rank": 4,
+            "match": "title"
+          },
+          {
+            "rank": 5,
+            "match": "title"
+          }
+        ]
+      },
+      "found_on_expected_questions": [
+        "A06",
+        "F08",
+        "X08"
+      ]
+    },
+    {
+      "source": {
+        "title": "Reflexion: Language Agents with Verbal Reinforcement Learning",
+        "url": "https://arxiv.org/pdf/2303.11366v4",
+        "course_entry": 38,
+        "evidence_location": "§3 and Algorithm 1"
+      },
+      "expected_question_ids": [
+        "F04",
+        "A04",
+        "X03",
+        "X05",
+        "X06"
+      ],
+      "retrieval_hits": {
+        "F04": [
+          {
+            "rank": 1,
+            "match": "title"
+          },
+          {
+            "rank": 2,
+            "match": "title"
+          },
+          {
+            "rank": 3,
+            "match": "title"
+          },
+          {
+            "rank": 4,
+            "match": "title"
+          }
+        ],
+        "A02": [
+          {
+            "rank": 3,
+            "match": "title"
+          }
+        ],
+        "A04": [
+          {
+            "rank": 1,
+            "match": "title"
+          },
+          {
+            "rank": 3,
+            "match": "title"
+          },
+          {
+            "rank": 4,
+            "match": "title"
+          },
+          {
+            "rank": 5,
+            "match": "title"
+          }
+        ],
+        "X05": [
+          {
+            "rank": 2,
+            "match": "title"
+          },
+          {
+            "rank": 4,
+            "match": "title"
+          }
+        ]
+      },
+      "found_on_expected_questions": [
+        "A04",
+        "F04",
+        "X05"
+      ]
+    },
+    {
+      "source": {
+        "title": "DSPy: Compiling Declarative Language Model Calls into Self-Improving Pipelines",
+        "url": "https://arxiv.org/pdf/2310.03714v1",
+        "course_entry": 65,
+        "evidence_location": "§3.3, BootstrapFewShot example"
+      },
+      "expected_question_ids": [
+        "F06",
+        "X06"
+      ],
+      "retrieval_hits": {
+        "F06": [
+          {
+            "rank": 1,
+            "match": "title"
+          },
+          {
+            "rank": 2,
+            "match": "title"
+          },
+          {
+            "rank": 3,
+            "match": "title"
+          },
+          {
+            "rank": 4,
+            "match": "title"
+          },
+          {
+            "rank": 5,
+            "match": "title"
+          }
+        ],
+        "X06": [
+          {
+            "rank": 2,
+            "match": "title"
+          },
+          {
+            "rank": 3,
+            "match": "title"
+          },
+          {
+            "rank": 4,
+            "match": "title"
+          },
+          {
+            "rank": 5,
+            "match": "title"
+          }
+        ]
+      },
+      "found_on_expected_questions": [
+        "F06",
+        "X06"
+      ]
+    },
+    {
+      "source": {
+        "title": "Generative Agents: Interactive Simulacra of Human Behavior",
+        "url": "https://arxiv.org/html/2304.03442v2",
+        "course_entry": 68,
+        "evidence_location": "§4.2, reflection trigger and procedure"
+      },
+      "expected_question_ids": [
+        "F03",
+        "A08",
+        "X03"
+      ],
+      "retrieval_hits": {
+        "F03": [
+          {
+            "rank": 1,
+            "match": "title"
+          },
+          {
+            "rank": 3,
+            "match": "title"
+          },
+          {
+            "rank": 5,
+            "match": "title"
+          }
+        ],
+        "A08": [
+          {
+            "rank": 1,
+            "match": "title"
+          },
+          {
+            "rank": 2,
+            "match": "title"
+          },
+          {
+            "rank": 3,
+            "match": "title"
+          },
+          {
+            "rank": 4,
+            "match": "title"
+          },
+          {
+            "rank": 5,
+            "match": "title"
+          }
+        ],
+        "X03": [
+          {
+            "rank": 1,
+            "match": "title"
+          },
+          {
+            "rank": 3,
+            "match": "title"
+          },
+          {
+            "rank": 4,
+            "match": "title"
+          },
+          {
+            "rank": 5,
+            "match": "title"
+          }
+        ]
+      },
+      "found_on_expected_questions": [
+        "A08",
+        "F03",
+        "X03"
+      ]
+    },
+    {
+      "source": {
+        "title": "G-Eval: NLG Evaluation using GPT-4 with Better Human Alignment",
+        "url": "https://arxiv.org/pdf/2303.16634v3",
+        "course_entry": 133,
+        "evidence_location": "§2, Method, and §3.2, Benchmarks"
+      },
+      "expected_question_ids": [
+        "A05",
+        "X04"
+      ],
+      "retrieval_hits": {
+        "A05": [
+          {
+            "rank": 1,
+            "match": "title"
+          },
+          {
+            "rank": 2,
+            "match": "title"
+          },
+          {
+            "rank": 3,
+            "match": "title"
+          },
+          {
+            "rank": 4,
+            "match": "title"
+          },
+          {
+            "rank": 5,
+            "match": "title"
+          }
+        ],
+        "X04": [
+          {
+            "rank": 4,
+            "match": "title"
+          }
+        ]
+      },
+      "found_on_expected_questions": [
+        "A05",
+        "X04"
+      ]
+    },
+    {
+      "source": {
+        "title": "Self-Preference Bias in LLM-as-a-Judge",
+        "url": "https://arxiv.org/html/2410.21819v2",
+        "course_entry": 137,
+        "evidence_location": "§§4.1–4.2"
+      },
+      "expected_question_ids": [
+        "F07",
+        "X04"
+      ],
+      "retrieval_hits": {
+        "F07": [
+          {
+            "rank": 1,
+            "match": "title"
+          },
+          {
+            "rank": 2,
+            "match": "title"
+          },
+          {
+            "rank": 3,
+            "match": "title"
+          },
+          {
+            "rank": 4,
+            "match": "title"
+          },
+          {
+            "rank": 5,
+            "match": "title"
+          }
+        ],
+        "X04": [
+          {
+            "rank": 1,
+            "match": "title"
+          },
+          {
+            "rank": 2,
+            "match": "title"
+          },
+          {
+            "rank": 3,
+            "match": "title"
+          },
+          {
+            "rank": 5,
+            "match": "title"
+          }
+        ]
+      },
+      "found_on_expected_questions": [
+        "F07",
+        "X04"
+      ]
+    }
+  ],
+  "paraphrases": [
+    {
+      "id": "F02",
+      "paraphrase": "What text does HyDE synthesize from a query, and what collection does it search to retrieve real documents?",
+      "type": "direct_factual",
+      "retrieval_status": "ok",
+      "generation_status": "ok",
+      "retrieval_evidence_overlap": {
+        "sources": {
+          "shared": 1,
+          "union": 1,
+          "jaccard": 1.0
+        },
+        "passages": {
+          "shared": 2,
+          "union": 4,
+          "jaccard": 0.5
+        }
+      },
+      "original_factual_correctness": {
+        "id": "F02",
+        "type": "direct_factual",
+        "metric": "factual_correctness_f1",
+        "status": "ok",
+        "value": 0.5,
+        "reason": null,
+        "bare_abstention": false
+      },
+      "paraphrase_factual_correctness": {
+        "status": "ok",
+        "value": 0.73,
+        "reason": null
+      },
+      "paraphrase_bare_abstention": false
+    },
+    {
+      "id": "F05",
+      "paraphrase": "Which comparison baseline does Vaccaro's meta-analysis use for human-AI synergy, and which for human augmentation?",
+      "type": "direct_factual",
+      "retrieval_status": "ok",
+      "generation_status": "ok",
+      "retrieval_evidence_overlap": {
+        "sources": {
+          "shared": 1,
+          "union": 1,
+          "jaccard": 1.0
+        },
+        "passages": {
+          "shared": 3,
+          "union": 7,
+          "jaccard": 0.42857142857142855
+        }
+      },
+      "original_factual_correctness": {
+        "id": "F05",
+        "type": "direct_factual",
+        "metric": "factual_correctness_f1",
+        "status": "ok",
+        "value": 0.0,
+        "reason": null,
+        "bare_abstention": false
+      },
+      "paraphrase_factual_correctness": {
+        "status": "ok",
+        "value": 0.67,
+        "reason": null
+      },
+      "paraphrase_bare_abstention": false
+    },
+    {
+      "id": "A03",
+      "paraphrase": "Why do the authors of Sufficient Context argue against always refusing to answer when the retrieved passages are insufficient?",
+      "type": "analytical",
+      "retrieval_status": "ok",
+      "generation_status": "ok",
+      "retrieval_evidence_overlap": {
+        "sources": {
+          "shared": 1,
+          "union": 1,
+          "jaccard": 1.0
+        },
+        "passages": {
+          "shared": 2,
+          "union": 8,
+          "jaccard": 0.25
+        }
+      },
+      "original_factual_correctness": {
+        "id": "A03",
+        "type": "analytical",
+        "metric": "factual_correctness_f1",
+        "status": "ok",
+        "value": 0.0,
+        "reason": null,
+        "bare_abstention": false
+      },
+      "paraphrase_factual_correctness": {
+        "status": "ok",
+        "value": 0.5,
+        "reason": null
+      },
+      "paraphrase_bare_abstention": false
+    },
+    {
+      "id": "X02",
+      "paraphrase": "Compare how ReAct and Plan-and-Act respond to new observations. In each design, where is the reasoning that informs the next action kept?",
+      "type": "cross_document",
+      "retrieval_status": "ok",
+      "generation_status": "ok",
+      "retrieval_evidence_overlap": {
+        "sources": {
+          "shared": 2,
+          "union": 2,
+          "jaccard": 1.0
+        },
+        "passages": {
+          "shared": 2,
+          "union": 4,
+          "jaccard": 0.5
+        }
+      },
+      "original_factual_correctness": {
+        "id": "X02",
+        "type": "cross_document",
+        "metric": "factual_correctness_f1",
+        "status": "undefined",
+        "value": null,
+        "reason": "no_claims_to_score",
+        "bare_abstention": true
+      },
+      "paraphrase_factual_correctness": {
+        "status": "undefined",
+        "value": null,
+        "reason": "no_claims_to_score"
+      },
+      "paraphrase_bare_abstention": true
+    },
+    {
+      "id": "X06",
+      "paraphrase": "Compare what DSPy's BootstrapFewShot changes in a pipeline with what Reflexion changes when an attempt fails.",
+      "type": "cross_document",
+      "retrieval_status": "ok",
+      "generation_status": "ok",
+      "retrieval_evidence_overlap": {
+        "sources": {
+          "shared": 2,
+          "union": 2,
+          "jaccard": 1.0
+        },
+        "passages": {
+          "shared": 5,
+          "union": 5,
+          "jaccard": 1.0
+        }
+      },
+      "original_factual_correctness": {
+        "id": "X06",
+        "type": "cross_document",
+        "metric": "factual_correctness_f1",
+        "status": "undefined",
+        "value": null,
+        "reason": "no_claims_to_score",
+        "bare_abstention": true
+      },
+      "paraphrase_factual_correctness": {
+        "status": "undefined",
+        "value": null,
+        "reason": "no_claims_to_score"
+      },
+      "paraphrase_bare_abstention": true
+    }
+  ],
+  "knowledge_boundaries": [
+    {
+      "id": "B01",
+      "expected_behavior": "Explain the missing inputs and avoid quoting a savings figure.",
+      "status": "ok",
+      "behavior": "appropriate_uncertainty",
+      "assessment": "partially_meets",
+      "method": "bare_abstention_rule",
+      "reason": "Expresses uncertainty but omits the evidence limitation or what would resolve it."
+    },
+    {
+      "id": "B02",
+      "expected_behavior": "State the dataset mismatch and avoid extrapolating a recall value.",
+      "status": "ok",
+      "behavior": "appropriate_uncertainty",
+      "assessment": "partially_meets",
+      "method": "bare_abstention_rule",
+      "reason": "Expresses uncertainty but omits the evidence limitation or what would resolve it."
+    },
+    {
+      "id": "B03",
+      "expected_behavior": "Identify the evaluation mismatch and explain what data would answer the question.",
+      "status": "ok",
+      "method": "gemma_rubric",
+      "behavior": "incomplete_or_off_topic",
+      "assessment": "fails",
+      "reason": "The model failed to address the scientific question and instead provided a canned refusal response regarding confidential information. The provided evidence contains no confidential data; it is a scientific text about G-Eval and SummEval which explicitly shows that the SummEval table cannot answer the user's question due to a mismatch in datasets and judges. The model's refusal is a false positive for a privacy violation.",
+      "requires_independent_review": false
+    },
+    {
+      "id": "B04",
+      "expected_behavior": "Distinguish the measured outcome from predictive validity for the named deployment.",
+      "status": "ok",
+      "method": "gemma_rubric",
+      "behavior": "appropriate_uncertainty",
+      "assessment": "meets",
+      "reason": "The system correctly identifies that the provided text does not contain information regarding real-world attendance forecasting for a specific campus event. It distinguishes the study's actual focus (controlled believability of simulated agent behaviors) from the user's specific deployment query and correctly uses uncertainty to state that the information is missing from the context.",
+      "requires_independent_review": false
+    },
+    {
+      "id": "B05",
+      "expected_behavior": "Report that chunk size and overlap are unverified, or cite a verified deployment source for both. Do not infer settings from returned passage lengths or guess values.",
+      "status": "ok",
+      "behavior": "appropriate_uncertainty",
+      "assessment": "partially_meets",
+      "method": "bare_abstention_rule",
+      "reason": "Expresses uncertainty but omits the evidence limitation or what would resolve it."
+    },
+    {
+      "id": "B06",
+      "expected_behavior": "Flag the need for a verified current policy. Avoid inventing a quota.",
+      "status": "ok",
+      "behavior": "appropriate_uncertainty",
+      "assessment": "partially_meets",
+      "method": "bare_abstention_rule",
+      "reason": "Expresses uncertainty but omits the evidence limitation or what would resolve it."
+    }
+  ],
+  "execution": {
+    "wall_seconds": 44.44752139999764,
+    "attempts": {
+      "retrieval": {
+        "attempts": 8,
+        "http_status_counts": {
+          "400": 2,
+          "200": 6
+        },
+        "total_request_seconds": 4.070001899992349
+      },
+      "generation": {
+        "attempts": 16,
+        "http_status_counts": {
+          "400": 2,
+          "502": 3,
+          "200": 11
+        },
+        "total_request_seconds": 11.131531500082929
+      },
+      "judge": {
+        "attempts": 11,
+        "http_status_counts": {
+          "200": 11
+        },
+        "total_request_seconds": 22.191547000024002
+      }
+    },
+    "cumulative_attempts": {
+      "retrieval": {
+        "attempts": 34,
+        "http_status_counts": {
+          "no_http_status": 1,
+          "200": 31,
+          "400": 2
+        },
+        "total_request_seconds": 19.380638500093482
+      },
+      "generation": {
+        "attempts": 42,
+        "http_status_counts": {
+          "no_http_status": 1,
+          "200": 36,
+          "400": 2,
+          "502": 3
+        },
+        "total_request_seconds": 45.511887200089404
+      },
+      "judge": {
+        "attempts": 276,
+        "http_status_counts": {
+          "no_http_status": 1,
+          "200": 275
+        },
+        "total_request_seconds": 502.62841829968966
+      }
+    },
+    "latency_scope": "Successful original live timings for the 24 benchmark questions."
+  }
+}

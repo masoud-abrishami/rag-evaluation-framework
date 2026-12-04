@@ -1,0 +1,106 @@
+{
+  "overall": {
+    "context_precision_with_reference": {
+      "mean": 0.1499999999925,
+      "valid_count": 3,
+      "failed_count": 0,
+      "inapplicable_count": 0
+    },
+    "context_recall": {
+      "mean": 0.4444444444444444,
+      "valid_count": 3,
+      "failed_count": 0,
+      "inapplicable_count": 0
+    },
+    "faithfulness": {
+      "mean": 0.3333333333333333,
+      "valid_count": 3,
+      "failed_count": 0,
+      "inapplicable_count": 0
+    },
+    "factual_correctness_f1": {
+      "mean": 0.0,
+      "valid_count": 1,
+      "failed_count": 0,
+      "inapplicable_count": 2
+    }
+  },
+  "direct_factual": {
+    "context_precision_with_reference": {
+      "mean": 0.4499999999775,
+      "valid_count": 1,
+      "failed_count": 0,
+      "inapplicable_count": 0
+    },
+    "context_recall": {
+      "mean": 1.0,
+      "valid_count": 1,
+      "failed_count": 0,
+      "inapplicable_count": 0
+    },
+    "faithfulness": {
+      "mean": 1.0,
+      "valid_count": 1,
+      "failed_count": 0,
+      "inapplicable_count": 0
+    },
+    "factual_correctness_f1": {
+      "mean": 0.0,
+      "valid_count": 1,
+      "failed_count": 0,
+      "inapplicable_count": 0
+    }
+  },
+  "analytical": {
+    "context_precision_with_reference": {
+      "mean": 0.0,
+      "valid_count": 1,
+      "failed_count": 0,
+      "inapplicable_count": 0
+    },
+    "context_recall": {
+      "mean": 0.0,
+      "valid_count": 1,
+      "failed_count": 0,
+      "inapplicable_count": 0
+    },
+    "faithfulness": {
+      "mean": 0.0,
+      "valid_count": 1,
+      "failed_count": 0,
+      "inapplicable_count": 0
+    },
+    "factual_correctness_f1": {
+      "mean": null,
+      "valid_count": 0,
+      "failed_count": 0,
+      "inapplicable_count": 1
+    }
+  },
+  "cross_document": {
+    "context_precision_with_reference": {
+      "mean": 0.0,
+      "valid_count": 1,
+      "failed_count": 0,
+      "inapplicable_count": 0
+    },
+    "context_recall": {
+      "mean": 0.3333333333333333,
+      "valid_count": 1,
+      "failed_count": 0,
+      "inapplicable_count": 0
+    },
+    "faithfulness": {
+      "mean": 0.0,
+      "valid_count": 1,
+      "failed_count": 0,
+      "inapplicable_count": 0
+    },
+    "factual_correctness_f1": {
+      "mean": null,
+      "valid_count": 0,
+      "failed_count": 0,
+      "inapplicable_count": 1
+    }
+  }
+}
